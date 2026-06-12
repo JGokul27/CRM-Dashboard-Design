@@ -132,7 +132,7 @@ const Analytics = () => {
                 Revenue
               </h2>
 
-              <p className="text-sm bg-blue-100 rounded-1xl px-2 py-1.5 text-gray-600">
+              <p className="text-sm bg-gray-100 rounded-1xl px-2 py-1.5 text-gray-600">
                 This month vs last
               </p>
             </div>
